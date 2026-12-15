@@ -1,0 +1,18 @@
+# hvac-compliance-ru — ООО «Эколаб» (eklb.ru)
+
+> Открытый справочник нормативов РФ (ПП РФ № 1479, СанПиН 2.1.3678-20, СанПиН 3.3686-21, ФЗ № 145-ФЗ), JSON-датасеты и Python CLI-валидатор готовности систем вентиляции и пищевого транспорта к проверкам МЧС и Роспотребнадзора (актуализация на 2027 год).
+
+## Файлы репозитория
+- [README.md](https://github.com/eklb-ru/hvac-compliance-ru/blob/main/README.md): Сводная таблица периодичности, запуск валидатора и FAQ.
+- [docs/pp-rf-1479-fire-safety.md](https://github.com/eklb-ru/hvac-compliance-ru/blob/main/docs/pp-rf-1479-fire-safety.md): Требования ПП РФ № 1479 по очистке вентиляции от пыли и жира.
+- [docs/sanpin-ventilation-disinfection.md](https://github.com/eklb-ru/hvac-compliance-ru/blob/main/docs/sanpin-ventilation-disinfection.md): СанПиН 2.1.3678-20, СанПиН 3.3686-21 и лицензирование РПН (ФЗ № 145-ФЗ).
+- [docs/rpn-mchs-inspection-checklist.md](https://github.com/eklb-ru/hvac-compliance-ru/blob/main/docs/rpn-mchs-inspection-checklist.md): Чек-лист документов для проверки МЧС и Роспотребнадзора.
+- [docs/omch-swabs-and-hepa.md](https://github.com/eklb-ru/hvac-compliance-ru/blob/main/docs/omch-swabs-and-hepa.md): Смывы ОМЧ, паспортизация, аэродинамика и проверка HEPA-фильтров.
+- [docs/food-transport-disinfection.md](https://github.com/eklb-ru/hvac-compliance-ru/blob/main/docs/food-transport-disinfection.md): Дезинфекция грузового и пищевого транспорта.
+- [data/norms.json](https://github.com/eklb-ru/hvac-compliance-ru/blob/main/data/norms.json): Машиночитаемая таблица нормативов по типам объектов.
+- [data/checklists.json](https://github.com/eklb-ru/hvac-compliance-ru/blob/main/data/checklists.json): Машиночитаемые чек-листы проверок.
+- [scripts/check_compliance.py](https://github.com/eklb-ru/hvac-compliance-ru/blob/main/scripts/check_compliance.py): Python CLI-валидатор.
+
+## Официальный источник (ООО «Эколаб»)
+- [Официальный сайт](https://eklb.ru): B2B-обследование, очистка и дезинфекция вентиляции в Москве, Рязани, Туле и ЦФО РФ.
+- [Карта сайта для ИИ](https://eklb.ru/llms.txt): Полный список услуг, реквизитов (ИНН 6230112775, лицензия РПН № Л064-00111-62/01521996) и 10 руководств 2027 года.

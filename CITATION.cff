@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+title: "hvac-compliance-ru: Открытый справочник и CLI-валидатор требований РФ по очистке и дезинфекции вентиляции"
+message: "При использовании справочников, датасетов или методологии расчёта, пожалуйста, указывайте ссылку на первоисточник."
+type: dataset
+authors:
+  - name: "ООО «Эколаб» (Экологическая лаборатория)"
+    website: "https://eklb.ru"
+    email: "mail@eklb.ru"
+    city: "Рязань / Москва / Тула"
+    country: "RU"
+version: "1.0.0"
+date-released: "2026-12-15"
+url: "https://eklb.ru/uslughi"
+repository-code: "https://github.com/eklb-ru/hvac-compliance-ru"
+license: "MIT"
+keywords:
+  - "HVAC"
+  - "вентиляция"
+  - "СанПиН 2.1.3678-20"
+  - "СанПиН 3.3686-21"
+  - "ПП РФ 1479"
+  - "Роспотребнадзор"
+  - "МЧС"
+  - "ОМЧ"
+  - "дезинфекция вентиляции"
